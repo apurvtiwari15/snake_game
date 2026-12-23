@@ -45,10 +45,19 @@ We have built a complete, futuristic, and polished **Apurv Game web application*
 
 ```
 snake_game/
-├── index.html       # Semantic HTML5 markup, overlays, HUD, and modal
-├── style.css        # Cyber theme tokens, glassmorphism, responsive styles
-├── script.js        # SoundEngine, ParticleManager, and SnakeGame engine
-└── README.md        # Full project documentation & instructions
+├── index.html               # Semantic HTML5 markup, overlays, HUD, and modal
+├── css/
+│   └── style.css            # Cyber theme tokens, glassmorphism, responsive styles
+├── js/
+│   ├── config.js            # Grid, speed, scoring, state & direction constants
+│   ├── sound-engine.js      # Self-contained Web Audio API synthesizer
+│   ├── particle-manager.js  # 60 FPS particle & floating text FX system
+│   ├── snake-game.js        # Core SnakeGame loop, input queue & rendering engine
+│   └── main.js              # Application bootstrap
+├── docs/
+│   └── WALKTHROUGH.md       # Project walkthrough & architecture notes
+├── .gitignore
+└── README.md                # Full project documentation & instructions
 ```
 
 ---
